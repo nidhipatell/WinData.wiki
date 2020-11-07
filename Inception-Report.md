@@ -1,15 +1,3 @@
-Access to Open Data just got easier
-
-DataWin: Inception Report
-
-Open Data Access Portal by Nidhi Patel &amp; Niraj Patel
-
-University of Windsor
-
-Dr. Kobti
-
-October 18, 2020
-
 _Vision and Business Case_
 
 Residents of City of Windsor can use this for access open data for research, application development or to improve their interaction with City of Windsor&#39;s services and facilities. The goal is to make the access as easy and convenient as possible.
@@ -21,26 +9,19 @@ _Use Cases_
 | **Use Case Name** | Visualize the dataset |
 | **Scope** | Open Data Access Portal |
 | **Level** | User goal |
-| **Primary Actor** | System or the user
- |
+| **Primary Actor** | System or the user|
 | **Stakeholder and Interests** | The stakeholder is the user, and they want to graph or map of their chosen dataset to appear on the screen |
-| **Preconditions** |
-- The User must be using the application to select the option to display/visualize the dataset
-- The user must select this option for this process to happen
-- User must have their chosen dataset open
- |
-| **Success Guarantee** | The visual representation of the dataset will be displayed, and user will be able to see it on their screen |
-| **Main Success Scenario** |
-1. User must be on the website
-2. User will navigate/choose the dataset that they want to see
-3. Depending on the type of data available they will have option for table/map/graph
-4. User chooses one of the options
-5. The chosen visual is displayed on the screen
- |
-| **Special Requirement** |
-- UI or GUI application to interact with the application
-- Internet connection
- |
+| **Preconditions** |- The User must be using the application to select the option to display/visualize the dataset
+                     - The user must select this option for this process to happen
+                     - User must have their chosen dataset open|
+| **Success Guarantee** | The visual representation of the dataset will be displayed, and the user will be able to see it on their screen |
+| **Main Success Scenario** | 1. User must be on the website
+                              2. User will navigate/choose the dataset that they want to see
+                              3. Depending on the type of data available they will have an option for table/map/graph
+                              4. User chooses one of the options
+                              5. The chosen visual is displayed on the screen|
+| **Special Requirement** |- UI or GUI application to interact with the application
+                           - Internet connection|
 | **Frequency of Occurrence** | Occurs whenever the user requests for it |
 | **Extensions** | Correct type of data may not be shown, size may vary depending on screen resolution |
 | **Technology and Data Variation List** | Database to hold datasetsGUI/Web UI to interact with the application |
