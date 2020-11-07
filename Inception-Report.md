@@ -11,9 +11,7 @@ _Use Cases_
 | **Level** | User goal |
 | **Primary Actor** | System or the user|
 | **Stakeholder and Interests** | The stakeholder is the user, and they want to graph or map of their chosen dataset to appear on the screen |
-| **Preconditions** |<ul><li>The User must be using the application to select the option to display/visualize the dataset<li>
-                     <li>The user must select this option for this process to happen</li>
-                     <li>User must have their chosen dataset open</li></ul>|
+| **Preconditions** |<ul><li>The User must be using the application to select the option to display/visualize the dataset<li><li>The user must select this option for this process to happen</li><li>User must have their chosen dataset open</li></ul>|
 | **Success Guarantee** | The visual representation of the dataset will be displayed, and the user will be able to see it on their screen |
 | **Main Success Scenario** | 1. User must be on the website
                               2. User will navigate/choose the dataset that they want to see
