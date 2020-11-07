@@ -65,8 +65,8 @@ _Prototype_
 
 Example showing how the list of datasets will look like
 
-![](RackMultipart20201107-4-c5ies3_html_61c63468eefc205f.png)
+![Data Visualization](https://user-images.githubusercontent.com/13652093/98433462-4aad0100-2095-11eb-9d7a-dcb8378f2e82.png)
 
-![](RackMultipart20201107-4-c5ies3_html_7ec5701c1ade16e0.png)
+![Data Visualization - Map](https://user-images.githubusercontent.com/13652093/98433473-57c9f000-2095-11eb-9b1c-87f15fc59599.png)
 
 Example of how data visualization will look like.
