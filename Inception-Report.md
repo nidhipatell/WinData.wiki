@@ -61,7 +61,7 @@ First elaboration iteration, the open dataset access portal will have the front-
 
 _Prototype_
 
-![](RackMultipart20201107-4-c5ies3_html_55b938b2e0a7677d.png)
+![Data Portal](https://user-images.githubusercontent.com/13652093/98433452-323ce680-2095-11eb-9d16-664e53d5a1ce.png)
 
 Example showing how the list of datasets will look like
 
